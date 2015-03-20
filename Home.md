@@ -1,4 +1,9 @@
-This is a Wiki page for CBIBOP project
+# Useful software for codalab:
+http://azure.microsoft.com/en-us/documentation/articles/machine-learning-r-csharp-web-service-examples/
+http://shiny.rstudio.com/gallery/
+https://brainbrowser.cbrain.mcgill.ca/
+https://github.com/xtk/X
+https://github.com/commontk/dcmjs
 
-01/08/15 Wiki page is created
+
 
