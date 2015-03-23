@@ -1,4 +1,4 @@
-03/23/15, 3:00pm - 4:00pm EDT. Attendees: Robert, Dmitry Gendolf, Dmitry Cherezov, Sandy and Artem.
+03/23/15, 3:00pm - 4:00pm EDT. Attendees: Robert, Dmitry Goldgof, Dmitry Cherezov, Sandy and Artem.
 Discussed cbibop's github webpage:
 * Should be Private vs. Public.
 * Automatically send emails when wiki page is updated. Set it up in digest mode.
