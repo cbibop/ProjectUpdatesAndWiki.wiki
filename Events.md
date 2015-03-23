@@ -12,6 +12,7 @@ Discussed Codalab:
 Next meeting in a week to prepare for face-to-face meeting.
 
 
+
 03/09/15. Google hangout meeting. Discussed different ways to improve cbibop's codalab appearance:
 * Replace front figure for the competition with a lung figure.
 * Change style theme for the front page.
