@@ -7,7 +7,7 @@ Discussed cbibop's github webpage:
 Discussed Codalab:
 * Add a link from submission page to TCIA archive when it is ready.
 * Add original results of the moist run to the leaderboard so that new results can be compared.
-* How to address memory limitations of VM. May be VM can be reconfigured rather than setup from scratch.
+* How to address memory limitations of VM. May be VM can be reconfigured with more memory rather than setup from scratch.
 
 Meet next time in a week to prepare for face-to-face meeting.
 
