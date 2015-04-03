@@ -5,5 +5,7 @@ Useful software to explore for codalab:
 * https://github.com/xtk/X
 * https://github.com/commontk/dcmjs
 
+***
+Setting up codalab on Azure: https://docs.google.com/document/d/19BFlHuXVlQEm8CZcisO6ppyG1f4Y6NhhGLrEi5-wWVE/edit?usp=sharing
 
 
