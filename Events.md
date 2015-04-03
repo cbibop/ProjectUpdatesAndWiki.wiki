@@ -1,4 +1,18 @@
-03/23/15, 3:00pm - 4:00pm EDT. Attendees: Robert, Dmitry Goldgof, Dmitry Cherezov, Sandy and Artem.
+04/01/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
+Discussed which image formats should be supported:
+* Currently evaluationSegmentation program supports only nifty.
+* Sandy suggests that DSO should be the main format.
+* Some kind of format converter will have to be implemented on the server.
+* At some point DICOM should be supported too. It is where the field is moving.
+
+Decided that current codalab implementation should be tested by all participating groups.
+* Artem will send an email instructions to everyone.
+* Each group will submit their algorithm for evaluation.
+* Jayashree will send a link to segmentation files.
+
+***
+
+03/23/15, 3:00pm - 4:00pm EDT. Attendees: Sandy, Dmitry Goldgof, Dmitry Cherezov, Binsheng and Artem.
 
 Discussed cbibop's github webpage:
 * Wiki pages should be Private vs. Public?
