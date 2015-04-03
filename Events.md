@@ -1,4 +1,5 @@
 04/01/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
+
 Discussed which image formats should be supported:
 * Currently evaluationSegmentation program supports only nifty.
 * Sandy suggests that DSO should be the main format.
