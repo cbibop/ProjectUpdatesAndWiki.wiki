@@ -9,7 +9,7 @@ Discussed which image formats should be supported:
 * At some point DICOM should be supported too. It is where the field is moving.
 
 Decided that current codalab implementation should be tested by all participating groups.
-* Artem will send an email instructions to everyone.
+* Artem will send an email with instructions to everyone.
 * Each group will submit their algorithm for evaluation.
 * Jayashree will send a link to segmentation files.
 
