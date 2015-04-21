@@ -1,11 +1,13 @@
 04/20/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
+
 Discussed how easy it is to modify Codalab to work on standalone workstations or AWS:
 * Codalab design relies on Azure virtual storage and worker queues. It will take some effort to re-write that.
 * This decision can be made later in the project.
 
-Discussed what should be the next step in the project.
+Discussed what should be the next step in the project:
 * Start importing segmentation algorithms into the cloud.
 * Dmitry Cherezov will send Artem their segmentation program with statically compiled libraries.
+
 Discussed how much human input is needed for initializing the algorithms:
 * It seems that ePad will need to be used for providing starting points for the algorithms.
 
