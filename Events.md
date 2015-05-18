@@ -6,7 +6,12 @@ Artem updated the group on the status of "Active Bar" and docker containers:
 * Segmentation programs will be installed inside docker containers and then run from docker containers.
 * Jayashree found out that Microsoft researchers are using now codalab worksheets with different docker containers. Artem will look how to call different docker containers from codalab worksheet.
 
-The group discussed the next steps 
+Yu brought an issue about using DCOM format for running segmentation challenges. 
+* The current program EvaluateSegmentation supports only nifty format.
+* MGH group should have scripts for converting DICOM to nifty
+* In the future codalab should support several different formats including DICOM.
+
+The group discussed the next steps:
 * Yu is finishing his segmentation program and will send it to Artem. Artem will install it inside docker container.
 * Slicer can be used as well for segmentation and other features. Artem will install it.
 
@@ -18,6 +23,18 @@ It was decided that initialization algorithms should be standardized:
 
 ***
 
+04/04/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng and Artem.
+
+Artem updated on the status of codalab
+* Installation of Active Bar.
+* Installation of docker container.
+* Codalab already has option for running docker containers but it needs to be installed.
+
+Discussed initialization algorithms for segmentation programs.
+* Dmitry will send initialization procedure for his algorithm.
+* Initialization algorithms should be standardized
+
+***
 
 04/20/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
 
@@ -74,5 +91,4 @@ Meet next time in a week to prepare for face-to-face meeting.
 * Let other people test segmentation submission.
 
 01/08/15 Wiki page is created.
-
 
