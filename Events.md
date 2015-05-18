@@ -13,7 +13,7 @@ The group discussed the next steps
 It was decided that initialization algorithms should be standardized:
 * Different programs use different initialization algorithms (AIM, seed circles, ). 
 * Three or four initialization algorithms will be supported by codalab. New algorithms will have to use one of the supported algorithms.
-* Every group will send their initialization algorithm to Artem and Artem will implement them to codalab.
+* Every group will send their initialization algorithm to Artem and Artem will implement them in codalab.
 
 
 ***
