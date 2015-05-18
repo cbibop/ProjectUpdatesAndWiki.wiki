@@ -1,4 +1,4 @@
-Link to codalab website: [medici4.cloudapp.net:8000](medici4.cloudapp.net:8000)
+Link to Azure VM codalab website: [link](medici4.cloudapp.net) [medici4.cloudapp.net:8000](medici4.cloudapp.net:8000)
 ***
 
 Instructions for preparation and submission of segmentation files for codalab evaluation: https://docs.google.com/document/d/1vnHXbtdzKnb6oJIJ6sU2FDRqRfJn18hwfSg8LWoSCFY/edit?usp=sharing
