@@ -1,4 +1,4 @@
-Link to Azure VM codalab website: www.google.com
+Link to Azure VM codalab website: [link](https://medici4.cloudapp.net:8000)
 
 ***
 
