@@ -15,6 +15,8 @@ It was decided that initialization algorithms should be standardized:
 * Every group will send their initialization algorithm to Artem and Artem will implement them to codalab.
 
 
+***
+
 
 04/20/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
 
