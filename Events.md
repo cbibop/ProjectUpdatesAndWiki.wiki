@@ -1,3 +1,21 @@
+05/18/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng, Yu and Artem. 
+
+Artem updated the group on the status of "Active Bar" and docker containers:
+* Now commands can be executed from web interface using codalab's "Active Bar" feature.
+* Now commands are executed inside a docker container.
+* Segmentation programs will be installed inside docker containers and then run from inside docker containers.
+
+The group discussed the next steps 
+* Yu is finishing his segmentation program and will send it to Artem. Artem will install it inside docker container.
+* Slicer can be used as well for segmentation and other features. Artem will install it.
+
+It was decided that initialization algorithms should be standardized:
+* Different programs use different initialization algorithms (AIM, seed circles, ). 
+* Three or four initialization algorithms will be supported by codalab. New algorithms will have to use one of the supported algorithms.
+* Every group will send their initialization algorithm to Artem and Artem will implement them to codalab.
+
+
+
 04/20/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Sandy, Binsheng, Yu and Artem.
 
 Discussed how easy it is to modify Codalab to work on standalone workstations or AWS:
@@ -53,6 +71,5 @@ Meet next time in a week to prepare for face-to-face meeting.
 * Let other people test segmentation submission.
 
 01/08/15 Wiki page is created.
-
 
 
