@@ -2,8 +2,9 @@
 
 Artem updated the group on the status of "Active Bar" and docker containers:
 * Now commands can be executed from web interface using codalab's "Active Bar" feature.
-* Now commands are executed inside a docker container.
-* Segmentation programs will be installed inside docker containers and then run from inside docker containers.
+* These ommands are executed inside a docker container.
+* Segmentation programs will be installed inside docker containers and then run from docker containers.
+* Jayashree found out that Microsoft researchers are using now codalab worksheets with different docker containers. Artem will look how to call different docker containers from codalab worksheet.
 
 The group discussed the next steps 
 * Yu is finishing his segmentation program and will send it to Artem. Artem will install it inside docker container.
