@@ -5,10 +5,10 @@ Dmitry Cherezov updated on the status of corrupted DSOs:
 * Some DSOs used in the challenge downloaded from TCIA are corrupted. The problem seems to come from affinity transformations used in nifty format.
 * DSOs will need to be fixed and reuploaded to TCIA and NCIPhub.
 
-Discussed the future steps for dockerizing the algorithms.
+Discussed future steps for dockerizing algorithms.
 * A simple feature competition like volume calculation can be used as a proof of principle for running challenges with docker containers.
 * Have to decide about the format of input and output for docker containers. Once the format is decided everyone's docker container should run using the same input and generate output in the same format (such as a csv file).
-* Sandy brought an issue about dockerizing matlab code and licensing issues. According to Jayashree once matlab code is compiled into a binary, the licence is not required.
+* Sandy brought an issue about dockerizing matlab code and licensing issues. According to Jayashree once matlab code is compiled into a binary, the licence is not needed.
 
 Discussed feature competition:
 * Ground truth is not needed. Codalab should be fine with it. Evaluation script can just do a simple classification calculation.
