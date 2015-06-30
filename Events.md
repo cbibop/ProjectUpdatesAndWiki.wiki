@@ -14,6 +14,9 @@ Discussed feature competition:
 * Ground truth is not needed. Codalab should be fine with it. Evaluation script can just do a simple classification calculation.
 
 
+***
+
+
 05/18/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng, Yu and Artem. 
 
 Artem updated the group on the status of "Active Bar" and docker containers:
