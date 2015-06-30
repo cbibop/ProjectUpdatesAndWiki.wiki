@@ -1,3 +1,19 @@
+05/29/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng, Sandy Yu, and Artem.
+* Sandy learned how to say "grouper sandwich" in Russian.
+
+Dmitry Cherezov updated on the status of corrupted DSOs:
+* Some DSOs used in the challenge downloaded from TCIA are corrupted. The problem seems to come from affinity transformations used in nifty format.
+* DSOs will need to be fixed and reuploaded to TCIA and NCIPhub.
+
+Discussed the future steps for dockerizing the algorithms.
+* A simple feature competition like volume calculation can be used as a proof of principle for running challenges with docker containers.
+* Have to decide about the format of input and output for docker containers. Once the format is decided everyone's docker container should run using the same input and generate output in the same format (such as a csv file).
+* Sandy brought an issue about dockerizing matlab code and licensing issues. According to Jayashree once matlab code is compiled into a binary, the licence is not required.
+
+Discussed feature competition:
+* Ground truth is not needed. Codalab should be fine with it. Evaluation script can just do a simple classification calculation.
+
+
 05/18/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng, Yu and Artem. 
 
 Artem updated the group on the status of "Active Bar" and docker containers:
