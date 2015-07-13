@@ -18,10 +18,10 @@ Last update: 7/13/2015
 
 
 
-** MRI T1 mapping
-*** QIBA data
-*** Dockerize Slicer and Freesurfer
-*** Identify other versions (e.g. Julia)
+**MRI T1 mapping**
+* QIBA data
+* Dockerize Slicer and Freesurfer
+* Identify other versions (e.g. Julia)
 
 
 **Supporting challenges:**
