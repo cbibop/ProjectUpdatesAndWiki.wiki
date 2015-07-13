@@ -28,6 +28,8 @@ Last update: 7/13/2015
 Support QIN feature comparison challenge
 
 
+
+**Useful information**
 Link to Azure VM codalab website: [medici4.cloudapp.net:8000](http://medici4.cloudapp.net:8000)
 
 ***
