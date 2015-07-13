@@ -26,6 +26,7 @@ Last update: 7/13/2015
 
 **Supporting challenges:**
 * Support QIN feature comparison challenge
+* Potential joint QIN/QIBA challenge
 
 
 ## Useful information
