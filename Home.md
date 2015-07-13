@@ -1,3 +1,17 @@
+Project Plan:
+
+(for this quarter)
+* Get basic version of C-BIBOP set up using the sponsored account (Azure) 
+* Set up the QIN feature comparison challenge
+* Work towards an entirely cloud-based challenge
+** Lung challenge
+*** Ability to parse TCIA shared lists
+*** Dockerize Moffitt segmentation algorithm
+*** Stanford to Dockerize nodule segmentation algorithm
+*** Identify basic open source lung field segmentation algorithm
+
+
+
 Link to Azure VM codalab website: [medici4.cloudapp.net:8000](http://medici4.cloudapp.net:8000)
 
 ***
