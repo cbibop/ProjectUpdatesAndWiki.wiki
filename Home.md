@@ -1,4 +1,6 @@
-Project Plan:
+# **Project Plan:**
+
+Last update: 7/13/2015
 
 (for this quarter)
 * Get basic version of C-BIBOP set up using the sponsored account (Azure) 
