@@ -7,17 +7,25 @@ Last update: 7/13/2015
 * Get basic version of C-BIBOP set up using the sponsored account (Azure) - done.
 * Set up the QIN feature comparison challenge - in progress
 * Work towards an entirely cloud-based challenge   
+
+
 * Lung challenge
 *** Ability to parse TCIA shared lists - in progress
 *** Dockerize Moffitt segmentation algorithm -in progress
 *** Stanford to Dockerize nodule segmentation algorithm -in progress
 *** Identify basic open source lung field segmentation algorithm
 **** Stanford has volunteered to test the lung Slicer CLI algorithm. Artem can worth with Sandy to evaluate. If acceptable, can Dockerize
+
+
+
 ** MRI T1 mapping
 *** QIBA data
 *** Dockerize Slicer and Freesurfer
 *** Identify other versions (e.g. Julia)
 
+
+**Supporting challenges:**
+Support QIN feature comparison challenge
 
 
 Link to Azure VM codalab website: [medici4.cloudapp.net:8000](http://medici4.cloudapp.net:8000)
