@@ -1,4 +1,4 @@
-## **Project Plan:**
+Project Plan:
 (for this quarter)
 
 Last update: 7/13/2015
