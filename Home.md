@@ -10,11 +10,11 @@ Last update: 7/13/2015
 
 
 **Lung challenge**
-*** Ability to parse TCIA shared lists - in progress
-*** Dockerize Moffitt segmentation algorithm -in progress
-*** Stanford to Dockerize nodule segmentation algorithm -in progress
-*** Identify basic open source lung field segmentation algorithm
-**** Stanford has volunteered to test the lung Slicer CLI algorithm. Artem can worth with Sandy to evaluate. If acceptable, can Dockerize
+* Ability to parse TCIA shared lists - in progress
+* Dockerize Moffitt segmentation algorithm -in progress
+* Stanford to Dockerize nodule segmentation algorithm -in progress
+* Identify basic open source lung field segmentation algorithm
+* Stanford has volunteered to test the lung Slicer CLI algorithm. Artem can worth with Sandy to evaluate. If acceptable, can Dockerize
 
 
 
