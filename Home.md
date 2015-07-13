@@ -6,7 +6,10 @@ Last update: 7/13/2015
 **Infrastructure**
 * Get basic version of C-BIBOP set up using the sponsored account (Azure) - done.
 * Set up the QIN feature comparison challenge - in progress
-* Work towards an entirely cloud-based challenge   
+* Work towards an entirely cloud-based challenge  
+* Add image viewer (perhaps ePad, as funded through CBIIT contract) 
+* Add more statistical analysis tools
+* Add web-based challenge creator (instead of uploading challenge bundles)
 
 
 **Lung challenge**
