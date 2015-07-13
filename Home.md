@@ -1,16 +1,21 @@
 ## **Project Plan:**
+(for this quarter)
 
 Last update: 7/13/2015
 
-(for this quarter)
-* Get basic version of C-BIBOP set up using the sponsored account (Azure) 
-* Set up the QIN feature comparison challenge
+* Get basic version of C-BIBOP set up using the sponsored account (Azure) - done.
+* Set up the QIN feature comparison challenge - in progress
 * Work towards an entirely cloud-based challenge
 ** Lung challenge
-*** Ability to parse TCIA shared lists
-*** Dockerize Moffitt segmentation algorithm
-*** Stanford to Dockerize nodule segmentation algorithm
+*** Ability to parse TCIA shared lists - in progress
+*** Dockerize Moffitt segmentation algorithm -in progress
+*** Stanford to Dockerize nodule segmentation algorithm -in progress
 *** Identify basic open source lung field segmentation algorithm
+**** Stanford has volunteered to test the lung Slicer CLI algorithm. Artem can worth with Sandy to evaluate. If acceptable, can Dockerize
+** MRI T1 mapping
+*** QIBA data
+*** Dockerize Slicer and Freesurfer
+*** Identify other versions (e.g. Julia)
 
 
 
