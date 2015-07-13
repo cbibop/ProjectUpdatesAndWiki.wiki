@@ -1,9 +1,9 @@
-Project Plan:
+## Project Plan:
 (for this quarter)
 
 Last update: 7/13/2015
 
-**Infrastructure **
+**Infrastructure**
 * Get basic version of C-BIBOP set up using the sponsored account (Azure) - done.
 * Set up the QIN feature comparison challenge - in progress
 * Work towards an entirely cloud-based challenge   
