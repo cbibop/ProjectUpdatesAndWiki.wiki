@@ -1,4 +1,4 @@
-# **Project Plan:**
+## **Project Plan:**
 
 Last update: 7/13/2015
 
