@@ -9,7 +9,7 @@ Last update: 7/13/2015
 * Work towards an entirely cloud-based challenge   
 
 
-* Lung challenge
+**Lung challenge**
 *** Ability to parse TCIA shared lists - in progress
 *** Dockerize Moffitt segmentation algorithm -in progress
 *** Stanford to Dockerize nodule segmentation algorithm -in progress
