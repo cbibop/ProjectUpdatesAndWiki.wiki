@@ -43,6 +43,8 @@ Link to Azure VM codalab website: [medici4.cloudapp.net:8000](http://medici4.clo
 ***
 
 Instructions for preparation and submission of segmentation files for codalab evaluation: https://docs.google.com/document/d/1vnHXbtdzKnb6oJIJ6sU2FDRqRfJn18hwfSg8LWoSCFY/edit?usp=sharing
+Adding a disk to Azure VM: https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-how-to-attach-disk/
+
 
 ***
 
@@ -55,5 +57,4 @@ Useful software to explore for codalab:
 
 ***
 Setting up codalab on Azure: https://docs.google.com/document/d/19BFlHuXVlQEm8CZcisO6ppyG1f4Y6NhhGLrEi5-wWVE/edit?usp=sharing
-
 
