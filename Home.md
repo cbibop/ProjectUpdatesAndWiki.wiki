@@ -38,6 +38,10 @@ Last update: 7/13/2015
 
 
 ## Useful information
+A mailing list for containers and workflows:
+https://list.nih.gov/cgi-bin/wa.exe?A0=itcr-cont-api-wg
+
+
 Link to Azure VM codalab website: [medici4.cloudapp.net:8000](http://medici4.cloudapp.net:8000)
 
 ***
@@ -58,4 +62,3 @@ Useful software to explore for codalab:
 
 ***
 Setting up codalab on Azure: https://docs.google.com/document/d/19BFlHuXVlQEm8CZcisO6ppyG1f4Y6NhhGLrEi5-wWVE/edit?usp=sharing
-
