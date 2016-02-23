@@ -1,3 +1,12 @@
+02/22/16, 4:00pm-5pm EDT.
+Attendees: Sandy, Dmitry Goldgof, Dmitry Cherezov and Artem
+* Discussed feature challenge poster for F2F. Dmitry will start working on the abstract. Deadline is this week. Artem will write description of statistical measure and participants.
+* Artem showed comparison of segmentation results between Dmitry's code and Columbia's algorithm for Duke's phantom data. For some nodules and insertion types, there is a large difference between two. Dmitry's algorithm overestimates nodule volumes sometimes a lot. This is probably because Dmitry's algorithm lacks LFS.  
+* Discussed that for the F2F meeting it is better to focus on comparing algorithms against the Moist run.
+* Next meeting is on Thursday, February 25th at noon Eastern time.
+
+*** 
+
 05/29/15, 3:00pm - 4:00pm EDT. Attendees: Jayashree, Dmitry Goldgof, Dmitry Cherezov, Binsheng, Sandy Yu, and Artem.
 * Sandy learned how to say "grouper sandwich" in Russian.
 
