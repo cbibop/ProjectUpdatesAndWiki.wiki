@@ -5,7 +5,7 @@
 
   Options:
 
-  1. Submitting Docker images with the submission bundle (should be less than 1GB in size).
+  1. Submitting Docker images with the submission bundle (must be less than 1GB in size).
 
     Pros: 
       1. Easy to implement.
