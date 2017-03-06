@@ -27,7 +27,7 @@
 
      Pros:
        1. Don’t need to deal with uploading large files. 
-       2. Allows large docker images
+       2. Allows large docker images.
 
      Cons:
        1. Requires hosting code on gitHub. 
