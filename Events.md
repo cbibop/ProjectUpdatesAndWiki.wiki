@@ -5,11 +5,10 @@ Agenda:
 Options:
 
 1. Submitting images less than 1 GB in size.
-
-Pros: 
-* Easy to implement
-Cons:     
-* May be hard to keep some images under 1GB in size since they rely on fat image processing libraries such as VTK, ITK etc
+  Pros: 
+    * Easy to implement
+  Cons:     
+    * May be hard to keep some images under 1GB in size since they rely on fat image processing libraries such as VTK, ITK etc
 
 2. Uploading images to DockerHub and providing a name of the image in the submission file.
 3. Uploading Dockerfile with submission and building images on the platform.
