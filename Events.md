@@ -36,6 +36,8 @@
 
 * Dealing with NIFTI and DSO segmentation formats
 
+* Standardizing format for running Docker images
+
 ***
 
 02/22/16, 4:00pm-5pm EDT.
