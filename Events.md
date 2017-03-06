@@ -5,6 +5,7 @@ Agenda:
 Options:
 
 1. Submitting images less than 1 GB in size.
+
   Pros: 
     * Easy to implement
   Cons:     
