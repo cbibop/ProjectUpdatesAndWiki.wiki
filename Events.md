@@ -3,7 +3,10 @@ Agenda:
 * What is the best day to get Docker images to CodaLab?
 
 Options:
-1. Submitting images less than 1 GB in size
+
+1. Submitting images less than 1 GB in size.
+2. Uploading images to DockerHub and providing a name of the image in the submission file.
+3. Uploading Dockerfile with submission and building images on the platform.
 
 
 
