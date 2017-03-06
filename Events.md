@@ -7,11 +7,19 @@ Options:
 1. Submitting images less than 1 GB in size.
 
   Pros: 
-    * Easy to implement
+    1. Easy to implement
   Cons:     
-    * May be hard to keep some images under 1GB in size since they rely on fat image processing libraries such as VTK, ITK etc
+    1. May be hard to keep some images under 1GB in size since they rely on fat image processing libraries such as VTK, ITK etc
 
 2. Uploading images to DockerHub and providing a name of the image in the submission file.
+
+  Pros: 
+    1. Don’t need to deal with uploading large files that can time out during update. Let “docker pull” command take care of this. 
+    2. Allows large docker images.
+  Cons: 
+    1. Makes submission process more complicated since it requires an additional step of uploading images to DockerHub. 
+    2. Some participants may want to keep their images private. (May be DockerHub has private repositories?)
+
 3. Uploading Dockerfile with submission and building images on the platform.
 
 
