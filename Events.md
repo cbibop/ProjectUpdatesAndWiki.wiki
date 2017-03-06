@@ -37,6 +37,7 @@
 * How to deal with NIFTI and DSO segmentation formats for feature extraction.
 
 * Standardizing format for running Docker images.
+  1. Keeping segmentations in the same or separate directories from the original images.
 
 ***
 
