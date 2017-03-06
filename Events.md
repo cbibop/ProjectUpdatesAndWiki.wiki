@@ -1,7 +1,7 @@
 03/06/2017, 4:00-5:00pm EDT.
-# Agenda:
+## Agenda:
 
-* What is the best day to get Docker images to CodaLab?
+* ###What is the best day to get Docker images to CodaLab?
 
 Options:
 
