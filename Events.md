@@ -1,6 +1,7 @@
 03/06/2017, 4:00-5:00pm EDT.
 Agenda:
-* What is the best day to get Docker images to CodaLab? 
+* What is the best day to get Docker images to CodaLab?
+
 Options:
 1. Submitting images less than 1 GB in size
 
