@@ -34,6 +34,7 @@
       2. Potential problems with building docker images.
       3. Some images may take long time to build
 
+* Dealing with NIFTI and DSO segmentation formats
 
 ***
 
