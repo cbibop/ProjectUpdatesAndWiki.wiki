@@ -1,3 +1,12 @@
+03/06/2017, 4:00-5:00pm EDT.
+Agenda:
+* What is the best day to get Docker images to CodaLab? Options:
+** Submitting images less than 1 GB in size
+
+
+
+***
+
 02/22/16, 4:00pm-5pm EDT.
 Attendees: Sandy, Dmitry Goldgof, Dmitry Cherezov and Artem
 * Discussed feature challenge poster for F2F. Dmitry will start working on the abstract. Deadline is this week. Artem will write description of statistical measure and participants.
