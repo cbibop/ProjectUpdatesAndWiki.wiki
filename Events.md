@@ -25,14 +25,14 @@
 
    3. Uploading Dockerfile with submission and building images on the platform.
 
-    Pros:
-      1. Don’t need to deal with uploading large files. 
-      2. Allows large docker images
+     Pros:
+       1. Don’t need to deal with uploading large files. 
+       2. Allows large docker images
 
-    Cons:
-      1. Requires hosting code on gitHub. 
-      2. Potential problems with building docker images.
-      3. Some images may take long time to build
+     Cons:
+       1. Requires hosting code on gitHub. 
+       2. Potential problems with building docker images.
+       3. Some images may take long time to build
 
 * How to deal with NIFTI and DSO segmentation formats at the same time for feature extraction.
 
