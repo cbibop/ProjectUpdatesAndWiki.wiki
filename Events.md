@@ -39,6 +39,11 @@
 * Standardizing format for running Docker images.
   1. Keeping segmentations in the same or separate directories from the original images.
 
+* Challenge organization:
+  1. Different algorithms extract the same features and report them on the leaderboard?
+  2. How many patients are used?
+
+
 ***
 
 02/22/16, 4:00pm-5pm EDT.
