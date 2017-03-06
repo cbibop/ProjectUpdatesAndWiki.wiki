@@ -23,9 +23,9 @@
       1. Makes submission process more complicated since it requires an additional step of uploading images to Docker repos. 
       2. Some participants may want to keep their images private. (Use private DockerHub repositories?)
 
-   3. Uploading Dockerfile with submission and building images on the platform.
+      3. Uploading Dockerfile with submission and building images on the platform.
 
-     Pros:
+    Pros:
        1. Don’t need to deal with uploading large files.
        2. Allows large docker images.
 
